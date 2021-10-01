@@ -42,6 +42,8 @@ Add this to your BiomeDef to make it generate as an island:
 
 Same modExtension as before, this time with the Oasis tag. This will generate a large shape in the center for a lake, and will push hills slightly towards the edges of the map.
 
+[Example maps](https://imgur.com/E428jZR)
+
 # Caverns
 
 Coming soon!

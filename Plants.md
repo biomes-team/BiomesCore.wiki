@@ -42,6 +42,8 @@ All the needed tags are present, as well as a few others. Once again, remember t
 
 You can use this system to define terrains outside the "standard" tags we use in Biomes!, which are currently:
 ```xml
+Water
+Soil
 Deep
 ChestDeep
 Shallow

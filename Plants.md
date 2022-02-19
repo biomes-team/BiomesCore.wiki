@@ -1,5 +1,3 @@
-_**Note: This page describes a currently in development system that will replace the older biomes! plant controls.**_
-
 This system precisely controls which terrain a plant may grow on. It allows plants to be restricted to any type of terrain, in any combination.
 It works through a string list added to both the terrain def and the plant def with a modextension.
 

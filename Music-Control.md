@@ -2,7 +2,7 @@
 
 You can add music, restrict the music to only play in a specific biome, and restrict it to only play during certain weather or events.
 
-To do this, add the `BiomesCore.DefModExtensions.Song_MapRestrictions` extension to your song. This example song that only plays on tropical type biomes, only while raining during an eclipse.
+To do this, add the `BiomesCore.DefModExtensions.Song_MapRestrictions` extension to your song. Here is an example song def that only plays on tropical type biomes, only while raining during an eclipse.
 
 ```
   <SongDef>

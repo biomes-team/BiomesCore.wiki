@@ -46,4 +46,22 @@ Same modExtension as before, this time with the Oasis tag. This will generate a 
 
 # Caverns
 
-Coming soon!
+```
+<modExtensions>
+<li Class="BiomesCore.DefModExtensions.BiomesMap">
+	<isCavern>true</isCavern>
+	<cavernShapes>
+		<li>Vanilla</li>
+		<li>TunnelNetwork</li>
+		<li>Smooth</li>
+		<li>Tubes</li>
+		<li>LargeChambers</li>
+		<li>SmallChambers</li>
+	</cavernShapes>
+</li>
+</modExtensions>
+```
+
+Cavern maps will be fully roofed. Toxic Fallout and Eclipse are blocked from occurring on Cavern maps.
+
+The "vanilla" cavern shape option will generate a vanilla map with vanilla mountains, but roofed. Here are what the other shape options look like: https://imgur.com/a/zHGelkW

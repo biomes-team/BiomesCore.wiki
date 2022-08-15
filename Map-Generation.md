@@ -65,3 +65,16 @@ Same modExtension as before, this time with the Oasis tag. This will generate a 
 Cavern maps will be fully roofed. Toxic Fallout and Eclipse are blocked from occurring on Cavern maps.
 
 The "vanilla" cavern shape option will generate a vanilla map with vanilla mountains, but roofed. Here are what the other shape options look like: https://imgur.com/a/zHGelkW
+
+# Misc
+
+This mod extension can be added to ore, to limit what biomes it can spawn in
+```<modExtensions>
+<li Class="BiomesCore.DefModExtensions.BiomesMap">
+	<allowedBiomes>
+		<li>TemperateForest</li>
+		<li>TemperateSwamp</li>
+	</allowedBiomes>
+</li>
+</modExtensions>
+```

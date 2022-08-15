@@ -1,3 +1,5 @@
+# Terrain Control
+
 This system precisely controls which terrain a plant may grow on. It allows plants to be restricted to any type of terrain, in any combination.
 It works through a string list added to both the terrain def and the plant def with a modextension.
 
@@ -55,3 +57,9 @@ Loose
 Solid
 Icy
 ```
+
+# Other Plant Control
+`<growingHours>0.25~0.8</growingHours>` This tag controls when your plant grows and when its rest period is. If you leave out this tag, it will default to vanilla growing hours. Use this for nocturnal plants!
+
+`<needsRest>true</needsRest>` Controls whether your plant has a resting period at all.
+

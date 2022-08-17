@@ -77,4 +77,7 @@ This mod extension can be added to ore, to limit what biomes it can spawn in
 	</allowedBiomes>
 </li>
 </modExtensions>
+
+Special terrain in Biomes! Core:
+Lava, Def name is "Terrain_NaturalTerrain", properties are heat and light production, damage to anything within 1 tile, and setting fire to flammable things within 1 tile.
 ```

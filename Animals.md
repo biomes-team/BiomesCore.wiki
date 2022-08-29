@@ -1,19 +1,3 @@
-### CompRuinedWithoutWater
-
-`BiomesCore.CompProperties_RuinedWithoutWater` is a comp that can replace the vanilla `CompProperties_TemperatureRuinable`. It functions the same way, except that items with this comp will also gradually ruin if left outside of water.
-
-This can be used for eggs of aquatic creatures, requiring them to be stored in water.
-
-```
-<comps>
-  <li Class="BiomesCore.CompProperties_RuinedWithoutWater">
-	<minSafeTemperature>-1</minSafeTemperature>
-	<maxSafeTemperature>32</maxSafeTemperature>
-	<progressPerDegreePerTick>0.00001</progressPerDegreePerTick>
-  </li>
-</comps>
-```
-
 ### CompPackHunter
 
 `BiomesCore.CompProperties_PackHunter` makes predators hunt in groups. Specifically, when one of them starts hunting, all other pawns of the same type within configurable range will join the hunt.
@@ -72,3 +56,15 @@ Either set `evolveIntoPawnKindDef` if it should evolve into a living creature (p
 
 ### Filth Eating
 `Allows for a creature to eat filth and gain hunger upon doing so. Great for anything that likes to eat detritus or gross stuff!
+
+
+### CompAnimalThingSpawner
+This comp is made for animals that spawn items. Items dropped by wild animals outside the home area are forbidden, items spawned in the home area or by tame animals are not.
+```
+<li Class="BiomesCore.ThingComponents.CompProperties_AnimalThingSpawner">
+	<thingToSpawn>BMT_DinoFeather</thingToSpawn>
+	<spawnCount>10</spawnCount>
+	<spawnIntervalRange>750000~900000</spawnIntervalRange>
+	<saveKeysPrefix>DinoFeather</saveKeysPrefix>
+</li>
+```

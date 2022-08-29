@@ -36,7 +36,7 @@ Either set `evolveIntoPawnKindDef` if it should evolve into a living creature (p
 ```
 
 ### Animal Control
-`Animal control allows for making a creature feed on blood from living creatures or off of terrain. When a creature feeds on the blood of another, it does not cause them to aggro. The latter is best used for creatures too small to feasily harm a plant or that would eat things too small to see in game, such as bugs.
+Animal control allows for making a creature feed on blood from living creatures or off of terrain. When a creature feeds on the blood of another, it does not cause them to aggro. The latter is best used for creatures too small to feasily harm a plant or that would eat things too small to see in game, such as bugs.
 <Defs>
 	<JobDef>
 		<defName>BC_BottomFeeder</defName>

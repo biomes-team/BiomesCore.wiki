@@ -50,3 +50,25 @@ Either set `evolveIntoPawnKindDef` if it should evolve into a living creature (p
   </li>
 </comps>
 ```
+
+### Animal Control
+`Animal control allows for making a creature feed on blood from living creatures or off of terrain. When a creature feeds on the blood of another, it does not cause them to aggro. The latter is best used for creatures too small to feasily harm a plant or that would eat things too small to see in game, such as bugs.
+<Defs>
+	<JobDef>
+		<defName>BC_BottomFeeder</defName>
+		<driverClass>BiomesCore.JobDriver_BottomFeeder</driverClass>
+		<reportString>eating.</reportString>
+		<allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+	</JobDef>
+
+	<JobDef>
+		<defName>BC_BloodDrinking</defName>
+		<driverClass>BiomesCore.JobDriver_BloodDrinking</driverClass>
+		<reportString>blood drinking from TargetA.</reportString>
+		<allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+	</JobDef>
+</Defs>
+```
+
+### Filth Eating
+`Allows for a creature to eat filth and gain hunger upon doing so. Great for anything that likes to eat detritus or gross stuff!

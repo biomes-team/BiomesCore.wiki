@@ -4,9 +4,9 @@
 
 ```
 <comps>
-  <li Class="BiomesCore.CompProperties_PackHunter">
-	<joinHuntRange>24</joinHuntRange>
-  </li>
+    <li Class="BiomesCore.CompProperties_PackHunter">
+        <joinHuntRange>24</joinHuntRange>
+    </li>
 </comps>
 ```
 
@@ -17,54 +17,114 @@ Either set `evolveIntoPawnKindDef` if it should evolve into a living creature (p
 
 ```
 <comps>
-  <li Class="BiomesCore.CompProperties_EvolveAtFixedAge">
+    <li Class="BiomesCore.CompProperties_EvolveAtFixedAge">
 
-	<!-- only use one of these two: -->
-	<evolveIntoPawnKindDef>SomePawnKindDef</evolveIntoPawnKindDef>
-	<evolveIntoThingDef>SomeThingDef</evolveIntoThingDef>
+        <!-- only use one of these two: -->
+        <evolveIntoPawnKindDef>SomePawnKindDef</evolveIntoPawnKindDef>
+        <evolveIntoThingDef>SomeThingDef</evolveIntoThingDef>
 
-	<ageInDays>600</ageInDays>
-	<carryOverAge>false</carryOverAge>
+        <ageInDays>600</ageInDays>
+        <carryOverAge>false</carryOverAge>
 
-	<filthAmount>10</filthAmount>
-	<filthDef>Filth_AmnioticFluid</filthDef>
-	<evolveSound>Hive_Spawn</evolveSound>
+        <filthAmount>10</filthAmount>
+        <filthDef>Filth_AmnioticFluid</filthDef>
+        <evolveSound>Hive_Spawn</evolveSound>
 
-	<inspectionStringKey>SomeTranslationKey</inspectionStringKey>
+        <inspectionStringKey>SomeTranslationKey</inspectionStringKey>
   </li>
 </comps>
 ```
 
-### Animal Control
-Animal control allows for making a creature feed on blood from living creatures or off of terrain. When a creature feeds on the blood of another, it does not cause them to aggro. The latter is best used for creatures too small to feasily harm a plant or that would eat things too small to see in game, such as bugs.
-<Defs>
-	<JobDef>
-		<defName>BC_BottomFeeder</defName>
-		<driverClass>BiomesCore.JobDriver_BottomFeeder</driverClass>
-		<reportString>eating.</reportString>
-		<allowOpportunisticPrefix>true</allowOpportunisticPrefix>
-	</JobDef>
+### AnimalControl
 
-	<JobDef>
-		<defName>BC_BloodDrinking</defName>
-		<driverClass>BiomesCore.JobDriver_BloodDrinking</driverClass>
-		<reportString>blood drinking from TargetA.</reportString>
-		<allowOpportunisticPrefix>true</allowOpportunisticPrefix>
-	</JobDef>
-</Defs>
+Animal control allows for making a creature feed on blood from living creatures, off of terrain or off of custom things on the map. When a creature feeds on the blood of another, it does not cause them to aggro. The latter is best used for creatures too small to feasily harm a plant or that would eat things too small to see in game, such as bugs.
+
+```
+<modExtensions>
+    <li Class="BiomesCore.DefModExtensions.Biomes_AnimalControl" MayRequire="BiomesTeam.BiomesCore">
+        <isBloodDrinkingAnimal>true</isBloodDrinkingAnimal>
+        <isCustomThingEater>false</isCustomThingEater> <!-- use in combination with comp CustomThingEater -->
+        <isBottomFeeder>false</isBottomFeeder> <!-- use in combination with comp BottomFeeder -->
+    </li>
+</modExtensions>
 ```
 
-### Filth Eating
-`Allows for a creature to eat filth and gain hunger upon doing so. Great for anything that likes to eat detritus or gross stuff!
+### CompCustomThingEater
 
+Allows for a creature to eat filth or other custom things and gain hunger upon doing so. Great for anything that likes to eat detritus or gross stuff!
+In addition to the comp, this also requires the flag in AnimalControl to be set.
+
+```
+<modExtensions>
+    <li Class="BiomesCore.DefModExtensions.Biomes_AnimalControl" MayRequire="BiomesTeam.BiomesCore">
+        <isCustomThingEater>true</isCustomThingEater>
+    </li>
+</modExtensions>
+<comps>
+    <li Class="BiomesCore.CompProperties_CustomThingEater">
+        <thingsToNutritionMapper>
+            <li>Filth_Slime~2</li> <!-- will eat slime and gain 2 nutrition from it -->
+        </thingsToNutritionMapper>
+    </li>
+</comps>
+```
+
+### CompBottomFeeder
+
+Allows for a creature to eat off of terrain on the map. Any terrain with the specified tag can be eaten.
+In addition to the comp, this also requires the flag in AnimalControl to be set.
+
+```
+<modExtensions>
+    <li Class="BiomesCore.DefModExtensions.Biomes_AnimalControl" MayRequire="BiomesTeam.BiomesCore">
+        <isBottomFeeder>true</isBottomFeeder>
+    </li>
+</modExtensions>
+<comps>
+    <li Class="BiomesCore.CompProperties_BottomFeeder">
+        <feedingTerrainTag>Water</feedingTerrainTag>
+    </li>
+</comps>
+```
 
 ### CompAnimalThingSpawner
+
 This comp is made for animals that spawn items. Items dropped by wild animals outside the home area are forbidden, items spawned in the home area or by tame animals are not.
+
 ```
-<li Class="BiomesCore.ThingComponents.CompProperties_AnimalThingSpawner">
-	<thingToSpawn>BMT_DinoFeather</thingToSpawn>
-	<spawnCount>10</spawnCount>
-	<spawnIntervalRange>750000~900000</spawnIntervalRange>
-	<saveKeysPrefix>DinoFeather</saveKeysPrefix>
-</li>
+<comps>
+    <li Class="BiomesCore.ThingComponents.CompProperties_AnimalThingSpawner">
+        <thingToSpawn>BMT_DinoFeather</thingToSpawn>
+        <spawnCount>10</spawnCount>
+        <spawnIntervalRange>750000~900000</spawnIntervalRange>
+        <saveKeysPrefix>DinoFeather</saveKeysPrefix>
+    </li>
+</comps>
+```
+
+### CompPassiveSelfHeal
+
+Animals with this comp will heal their injuries automatically. Specify the cooldown of this ability in ticks, the amount to heal, and whether it can only heal bleeding injuries.
+
+```
+<comps>
+    <li Class="BiomesCore.CompProperties_PassiveSelfHeal">
+        <cooldown>1000</cooldown>
+        <healFactor>10</healFactor>
+        <onlyHealBleeding>true</onlyHealBleeding>
+    </li>
+</comps>
+```
+
+### CompMakeFilthTrail
+
+Animals with this comp will leave behind a filth trail when they move around.
+
+```
+<comps>
+    <li Class="BiomesCore.CompProperties_MakeFilthTrail">
+        <cooldown>0</cooldown>
+        <filthDef>Filth_Slime</filthDef>
+    </li>
+</comps>
 ```

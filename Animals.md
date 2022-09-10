@@ -6,6 +6,7 @@
 <comps>
     <li Class="BiomesCore.CompProperties_PackHunter">
         <joinHuntRange>24</joinHuntRange>
+        <joinMaxPain>0.3</joinMaxPain>
     </li>
 </comps>
 ```

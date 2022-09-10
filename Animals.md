@@ -10,6 +10,25 @@
 </comps>
 ```
 
+### CompPackDefense
+
+`BiomesCore.CompProperties_PackDefense` makes creatures retaliate as a group. When any of them is attacked, all other pawns of the same type within configurable range will attack the original attacker.
+
+```
+<comps>
+    <li Class="BiomesCore.CompProperties_PackDefense">
+        <baseChance>0.9</baseChance>
+        <attackerMaxDistance>30</attackerMaxDistance>
+        <joinDefenseRange>20</joinDefenseRange>
+        <joinMaxPain>0.3</joinMaxPain>
+        <maxNumMeleeAttacks>3</maxNumMeleeAttacks>
+        <expiryInterval>500</expiryInterval>
+        <attackDoorIfTargetLost>true</attackDoorIfTargetLost>
+        <canBashFences>false</canBashFences>
+    </li>
+</comps>
+```
+
 ### CompEvolveAtFixedAge
 
 `BiomesCore.CompProperties_EvolveAtFixedAge` can be used to make a creature turn into another creature or thing at a given biological age.

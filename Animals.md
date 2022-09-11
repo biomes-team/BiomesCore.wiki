@@ -14,7 +14,7 @@
 
 ### CompPackDefense
 
-`BiomesCore.CompProperties_PackDefense` makes creatures retaliate as a group. When any of them is attacked, all other pawns of the same type within configurable range will attack the original attacker. Predators are less likely to attack animal groups with this comp, based on the given `predatorConfidenceFactor`.
+`BiomesCore.CompProperties_PackDefense` makes creatures retaliate as a group. When any of them is attacked, all other pawns of the same type within configurable range will attack the original attacker. Predators are less likely to attack animal groups with this comp, based on the given `predatorConfidencePenalty`.
 
 ```
 <comps>
@@ -27,7 +27,7 @@
         <expiryInterval>500</expiryInterval>
         <attackDoorIfTargetLost>true</attackDoorIfTargetLost>
         <canBashFences>false</canBashFences>
-        <predatorConfidenceFactor>0.5</predatorConfidenceFactor>
+        <predatorConfidencePenalty>100</predatorConfidencePenalty>
     </li>
 </comps>
 ```

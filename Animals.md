@@ -1,19 +1,20 @@
 ### CompPackHunter
 
-`BiomesCore.CompProperties_PackHunter` makes predators hunt in groups. Specifically, when one of them starts hunting, all other pawns of the same type within configurable range will join the hunt.
+`BiomesCore.CompProperties_PackHunter` makes predators hunt in groups. Specifically, when one of them starts hunting, all other pawns of the same type within configurable range will join the hunt. Predators hunting as a pack will go for larger/stronger prey, based on the `packConfidenceBonusPerMember`.
 
 ```
 <comps>
     <li Class="BiomesCore.CompProperties_PackHunter">
         <joinHuntRange>24</joinHuntRange>
         <joinMaxPain>0.3</joinMaxPain>
+        <packConfidenceBonusPerMember>0.25</packConfidenceBonusPerMember>
     </li>
 </comps>
 ```
 
 ### CompPackDefense
 
-`BiomesCore.CompProperties_PackDefense` makes creatures retaliate as a group. When any of them is attacked, all other pawns of the same type within configurable range will attack the original attacker.
+`BiomesCore.CompProperties_PackDefense` makes creatures retaliate as a group. When any of them is attacked, all other pawns of the same type within configurable range will attack the original attacker. Predators are less likely to attack animal groups with this comp, based on the given `predatorConfidenceFactor`.
 
 ```
 <comps>
@@ -26,6 +27,7 @@
         <expiryInterval>500</expiryInterval>
         <attackDoorIfTargetLost>true</attackDoorIfTargetLost>
         <canBashFences>false</canBashFences>
+        <predatorConfidenceFactor>0.5</predatorConfidenceFactor>
     </li>
 </comps>
 ```

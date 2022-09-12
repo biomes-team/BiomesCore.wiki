@@ -2,7 +2,7 @@
 
 `BiomesCore.CompProperties_PackHunter` makes predators hunt in groups. Specifically, when one of them starts hunting, all other pawns of the same type within configurable range will join the hunt. Predators hunting as a pack will go for larger/stronger prey, based on the `packConfidenceBonusPerMember`.
 
-```
+```xml
 <comps>
     <li Class="BiomesCore.CompProperties_PackHunter">
         <joinHuntRange>24</joinHuntRange>
@@ -16,7 +16,7 @@
 
 `BiomesCore.CompProperties_PackDefense` makes creatures retaliate as a group. When any of them is attacked, all other pawns of the same type within configurable range will attack the original attacker. Predators are less likely to attack animal groups with this comp, based on the given `predatorConfidencePenalty`.
 
-```
+```xml
 <comps>
     <li Class="BiomesCore.CompProperties_PackDefense">
         <baseChance>0.9</baseChance>
@@ -37,7 +37,7 @@
 `BiomesCore.CompProperties_EvolveAtFixedAge` can be used to make a creature turn into another creature or thing at a given biological age.
 Either set `evolveIntoPawnKindDef` if it should evolve into a living creature (pawn), or `evolveIntoThingDef` if it should evolve into an inanimate object. In the former case, faction and gender will be carried over to the new pawn, but nothing else.
 
-```
+```xml
 <comps>
     <li Class="BiomesCore.CompProperties_EvolveAtFixedAge">
 
@@ -61,7 +61,7 @@ Either set `evolveIntoPawnKindDef` if it should evolve into a living creature (p
 
 Animal control allows for making a creature feed on blood from living creatures, off of terrain or off of custom things on the map. When a creature feeds on the blood of another, it does not cause them to aggro. The latter is best used for creatures too small to feasily harm a plant or that would eat things too small to see in game, such as bugs.
 
-```
+```xml
 <modExtensions>
     <li Class="BiomesCore.DefModExtensions.Biomes_AnimalControl" MayRequire="BiomesTeam.BiomesCore">
         <isBloodDrinkingAnimal>true</isBloodDrinkingAnimal>
@@ -76,7 +76,7 @@ Animal control allows for making a creature feed on blood from living creatures,
 Allows for a creature to eat filth or other custom things and gain hunger upon doing so. Great for anything that likes to eat detritus or gross stuff!
 In addition to the comp, this also requires the flag in AnimalControl to be set.
 
-```
+```xml
 <modExtensions>
     <li Class="BiomesCore.DefModExtensions.Biomes_AnimalControl" MayRequire="BiomesTeam.BiomesCore">
         <isCustomThingEater>true</isCustomThingEater>
@@ -96,7 +96,7 @@ In addition to the comp, this also requires the flag in AnimalControl to be set.
 Allows for a creature to eat off of terrain on the map. Any terrain with the specified tag can be eaten.
 In addition to the comp, this also requires the flag in AnimalControl to be set.
 
-```
+```xml
 <modExtensions>
     <li Class="BiomesCore.DefModExtensions.Biomes_AnimalControl" MayRequire="BiomesTeam.BiomesCore">
         <isBottomFeeder>true</isBottomFeeder>
@@ -113,7 +113,7 @@ In addition to the comp, this also requires the flag in AnimalControl to be set.
 
 This comp is made for animals that spawn items. Items dropped by wild animals outside the home area are forbidden, items spawned in the home area or by tame animals are not.
 
-```
+```xml
 <comps>
     <li Class="BiomesCore.ThingComponents.CompProperties_AnimalThingSpawner">
         <thingToSpawn>BMT_DinoFeather</thingToSpawn>
@@ -128,7 +128,7 @@ This comp is made for animals that spawn items. Items dropped by wild animals ou
 
 Animals with this comp will heal their injuries automatically. Specify the cooldown of this ability in ticks, the amount to heal, and whether it can only heal bleeding injuries.
 
-```
+```xml
 <comps>
     <li Class="BiomesCore.CompProperties_PassiveSelfHeal">
         <cooldown>1000</cooldown>
@@ -142,7 +142,7 @@ Animals with this comp will heal their injuries automatically. Specify the coold
 
 Animals with this comp will leave behind a filth trail when they move around.
 
-```
+```xml
 <comps>
     <li Class="BiomesCore.CompProperties_MakeFilthTrail">
         <cooldown>0</cooldown>

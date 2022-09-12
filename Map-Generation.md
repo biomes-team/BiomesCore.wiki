@@ -2,7 +2,7 @@
 
 Add this to your BiomeDef to make it generate as an island:
 
-```
+```xml
 <modExtensions>
 <li Class="BiomesCore.DefModExtensions.BiomesMap">
         <isIsland>true</isIsland>
@@ -32,7 +32,7 @@ Add this to your BiomeDef to make it generate as an island:
 
 # Oasis
 
-```
+```xml
 <modExtensions>
 <li Class="BiomesCore.DefModExtensions.BiomesMap">
         <isOasis>true</isOasis>
@@ -46,7 +46,7 @@ Same modExtension as before, this time with the Oasis tag. This will generate a 
 
 # Caverns
 
-```
+```xml
 <modExtensions>
 <li Class="BiomesCore.DefModExtensions.BiomesMap">
 	<isCavern>true</isCavern>
@@ -69,7 +69,8 @@ The "vanilla" cavern shape option will generate a vanilla map with vanilla mount
 # Misc
 
 This mod extension can be added to ore, to limit what biomes it can spawn in
-```<modExtensions>
+```xml
+<modExtensions>
 <li Class="BiomesCore.DefModExtensions.BiomesMap">
 	<allowedBiomes>
 		<li>TemperateForest</li>

@@ -14,7 +14,7 @@ This can be used for eggs of aquatic creatures, requiring them to be stored in w
 </comps>
 ```
 
-### CompDamageImmunities and CompHediffImmunities
+### CompDamageImmunities & CompHediffImmunities
 Comps adding damage/hediff immunities to pawns, with an option to toggle text motes:
 
 ```xml

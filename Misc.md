@@ -4,7 +4,7 @@
 
 This can be used for eggs of aquatic creatures, requiring them to be stored in water.
 
-```
+```xml
 <comps>
   <li Class="BiomesCore.CompProperties_RuinedWithoutWater">
 	<minSafeTemperature>-1</minSafeTemperature>

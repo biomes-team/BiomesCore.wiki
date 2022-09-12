@@ -2,9 +2,9 @@ Biomes! Core includes code for several incidents, which you can access and custo
 
 # Plant Sprout
 
-An incident similar to Ambrosia Sprout, but customizeable. The incident def is the same as a vanilla incident def, but with 3 added tags. Here is an example def: 
+An incident similar to Ambrosia Sprout, but customizable. The incident def is the same as a vanilla incident def, but with 3 added tags. Here is an example def: 
 
-```
+```xml
 <PlantSproutIncidentDef>
 	<plant>BMT_Ambrosyx</plant>
 	<amount>10~20</amount>

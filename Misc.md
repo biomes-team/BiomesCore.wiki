@@ -19,7 +19,7 @@ Comps adding damage/hediff immunities to pawns, with an option to toggle text mo
 
 ```xml
 <comps>
-  <li Class="Immunities.CompProperties_DamageImmunities">
+  <li Class="BiomesCore.CompProperties_DamageImmunities">
     <throwText>true</throwText>
     <textColor>(255,200,200)</textColor>
     <textDuration>3</textDuration> <!-- In seconds -->
@@ -28,7 +28,7 @@ Comps adding damage/hediff immunities to pawns, with an option to toggle text mo
       <li>AcidBurn</li>
     </damageDefs>
   </li>
-  <li Class="Immunities.CompProperties_HediffImmunities">
+  <li Class="BiomesCore.CompProperties_HediffImmunities">
     <throwText>true</throwText>
     <textColor>(0,255,0)</textColor>
     <textDuration>3</textDuration> <!-- In seconds -->

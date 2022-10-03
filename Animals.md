@@ -150,3 +150,16 @@ Animals with this comp will leave behind a filth trail when they move around.
     </li>
 </comps>
 ```
+
+### CompLurePrey
+
+Predators with `BiomesCore.CompProperties_LurePrey` will attract prey and wait before attacking until it's close to them.
+
+```xml
+<comps>
+    <li Class="BiomesCore.CompProperties_LurePrey">
+        <preyApproachTimeout>5000</preyApproachTimeout>
+        <attackOnDistance>3</attackOnDistance>
+    </li>
+</comps>
+```

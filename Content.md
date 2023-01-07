@@ -1,9 +1,10 @@
 # Animals
 
-
 ## Flamingo
 
-![Flamingo](/home/joseasoler/.local/share/Steam/steamapps/workshop/content/294100/2038000893/1.4/Textures/BiomesCore_Things/Animal/Flamingo/Flamingo_east.png "Flamingo")
+https://github.com/biomes-team/BiomesCore/blob/master/1.4/Textures/BiomesCore_Things/Animal/Flamingo/Flamingo_east.png
+
+![Flamingo](https://raw.githubusercontent.com/biomes-team/BiomesCore/master/1.4/Textures/BiomesCore_Things/Animal/Flamingo/Flamingo_east.png "Flamingo")
 
 Wading birds that get their color from the krill they eat by filtering food out of the water with their beaks. They thrive anywhere with warm, shallow water.
 
@@ -105,10 +106,9 @@ Wading birds that get their color from the krill they eat by filtering food out 
 
 # Plants
 
-
 ## Ambrosyx
 
-![Ambrosyx](/home/joseasoler/.local/share/Steam/steamapps/workshop/content/294100/2038000893/1.4/Textures/BiomesCore_Things/Plant/Ambrosyx/Ambrosyx_a.png "Ambrosyx")
+![Ambrosyx](https://raw.githubusercontent.com/biomes-team/BiomesCore/master/1.4/Textures/BiomesCore_Things/Plant/Ambrosyx/Ambrosyx_a.png "Ambrosyx")
 
 A rare wild shroom which yields the ambrosia fruit. Ambrosia fruit is delicious and produces a drug-like mood boost. Ambrosia cannot be farmed, which makes wild ambrosia groves very valuable.
 
@@ -153,7 +153,7 @@ Its rarity, beauty, and desirability are why ambrosia was named after the food o
 
 ## Coral coconut tree
 
-![Coral coconut tree](/home/joseasoler/.local/share/Steam/steamapps/workshop/content/294100/2038000893/1.4/Textures/BiomesCore_Things/Plant/CoconutPalm/CoconutPalm.png "Coral coconut tree")
+![Coral coconut tree](https://raw.githubusercontent.com/biomes-team/BiomesCore/master/1.4/Textures/BiomesCore_Things/Plant/CoconutPalm/CoconutPalm.png "Coral coconut tree")
 
 A tropical tree with a tall, naked trunk topped by a cluster of very broad leaves. This variety produces coconuts.
 
@@ -197,10 +197,9 @@ A tropical tree with a tall, naked trunk topped by a cluster of very broad leave
 
 # Things
 
-
 ## Coral coconuts
 
-![Coral coconuts](/home/joseasoler/.local/share/Steam/steamapps/workshop/content/294100/2038000893/1.4/Textures/BiomesCore_Things/Items/Crops/Coconut.png "Coral coconuts")
+![Coral coconuts](https://raw.githubusercontent.com/biomes-team/BiomesCore/master/1.4/Textures/BiomesCore_Things/Items/Crops/Coconut.png "Coral coconuts")
 
 Big round fruit with a hard shell and a milky center
 
@@ -229,7 +228,7 @@ Big round fruit with a hard shell and a milky center
 
 ## Crabshell
 
-![Crabshell](/home/joseasoler/.local/share/Steam/steamapps/workshop/content/294100/2038000893/1.4/Textures/BiomesCore_Things/Items/Chitin/Chitin_A.png "Crabshell")
+![Crabshell](https://raw.githubusercontent.com/biomes-team/BiomesCore/master/1.4/Textures/BiomesCore_Things/Items/Chitin/Chitin_A.png "Crabshell")
 
 A strong chitinous shell taken from a crustacean.
 
@@ -379,7 +378,7 @@ The tanned skin of a gastropod, like a slug or snail. Gastropodskin feels crumbl
 
 ## Gray shell
 
-![Gray shell](/home/joseasoler/.local/share/Steam/steamapps/workshop/content/294100/2038000893/1.4/Textures/BiomesCore_Things/Items/Chitin/Chitin_A.png "Gray shell")
+![Gray shell](https://raw.githubusercontent.com/biomes-team/BiomesCore/master/1.4/Textures/BiomesCore_Things/Items/Chitin/Chitin_A.png "Gray shell")
 
 A strong, gray, chitinous shell.
 
@@ -420,7 +419,7 @@ A strong, gray, chitinous shell.
 
 ## Green shell
 
-![Green shell](/home/joseasoler/.local/share/Steam/steamapps/workshop/content/294100/2038000893/1.4/Textures/BiomesCore_Things/Items/Chitin/Chitin_A.png "Green shell")
+![Green shell](https://raw.githubusercontent.com/biomes-team/BiomesCore/master/1.4/Textures/BiomesCore_Things/Items/Chitin/Chitin_A.png "Green shell")
 
 A strong, green, chitinous shell.
 
@@ -463,7 +462,7 @@ A strong, green, chitinous shell.
 
 ## Molluskshell
 
-![Molluskshell](/home/joseasoler/.local/share/Steam/steamapps/workshop/content/294100/2038000893/1.4/Textures/BiomesCore_Things/Items/Chitin/Chitin_A.png "Molluskshell")
+![Molluskshell](https://raw.githubusercontent.com/biomes-team/BiomesCore/master/1.4/Textures/BiomesCore_Things/Items/Chitin/Chitin_A.png "Molluskshell")
 
 Hard shell plates from Mollusks like snails or clams.
 

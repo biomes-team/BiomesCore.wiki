@@ -2,8 +2,6 @@
 
 ## Flamingo
 
-https://github.com/biomes-team/BiomesCore/blob/master/1.4/Textures/BiomesCore_Things/Animal/Flamingo/Flamingo_east.png
-
 ![Flamingo](https://raw.githubusercontent.com/biomes-team/BiomesCore/master/1.4/Textures/BiomesCore_Things/Animal/Flamingo/Flamingo_east.png "Flamingo")
 
 Wading birds that get their color from the krill they eat by filtering food out of the water with their beaks. They thrive anywhere with warm, shallow water.

@@ -45,7 +45,7 @@ Preview:
 
 ### CompAnimalsAroundThing
 
-The thing will periodically spawn a pawn around it. Spawned pawns will follow their spawner thing, but are not hostile to colonists.
+The thing will periodically spawn a pawn around it. Spawned pawns will follow their spawner thing, but are not hostile to colonists. This pawn can also be applied to animals.
 
 ```
 <li Class="BiomesCore.ThingComponents.CompProperties_CompAnimalsAroundThing">

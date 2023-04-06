@@ -42,3 +42,23 @@ Comps adding damage/hediff immunities to pawns, with an option to toggle text mo
 Preview:
 
 ![vgy.me](https://i.vgy.me/OAdhxN.gif)
+
+### CompAnimalsAroundThing
+
+The thing will periodically spawn a pawn around it. Spawned pawns will follow their spawner thing, but are not hostile to colonists.
+
+```
+<li Class="BiomesCore.ThingComponents.CompProperties_CompAnimalsAroundThing">
+        <!-- Pawn to spawn. -->
+	<pawnDef>BMT_Jellypot</pawnDef> 
+        <!--
+        When this thing spawns, it will automatically spawn 1 pawn.
+        Then it will periodically spawn more until reaching 3.
+        -->
+	<pawnCount>1~3</pawnCount>
+        <!-- Will try to spawn another pawn after this time interval. --> 
+	<pawnSpawnIntervalDays>1.2~1.5</pawnSpawnIntervalDays>
+        <!-- Sound to play when a new pawn is created. -->
+	<spawnSound>Hive_Spawn</spawnSound>
+</li>
+```

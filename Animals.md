@@ -73,7 +73,8 @@ Animal control allows for making a creature feed on blood from living creatures,
 
 ### CompCustomThingEater
 
-Allows for a creature to eat filth or other custom things and gain hunger upon doing so. Great for anything that likes to eat detritus or gross stuff!
+Allows for a creature to eat filth or other custom things and reduce hunger upon doing so. Great for anything that likes to eat detritus or gross stuff!
+
 In addition to the comp, this also requires the flag in AnimalControl to be set.
 
 ```xml
@@ -84,8 +85,10 @@ In addition to the comp, this also requires the flag in AnimalControl to be set.
 </modExtensions>
 <comps>
     <li Class="BiomesCore.CompProperties_CustomThingEater">
+        <filthNutrition>0.3</filthNutrition> <!-- Will eat any kind of organic filth and gain 0.3 nutrition from it. -->
         <thingsToNutritionMapper>
-            <li>Filth_Slime~2</li> <!-- will eat slime and gain 2 nutrition from it -->
+            <li>Filth_RubbleRock~2</li> <!-- will eat rock rubble and gain 2 nutrition from it. -->
+            <li>Filth_Slime~2</li> <!-- will eat slime and gain 2 nutrition from it. This overrides the filthNutrition value. -->
         </thingsToNutritionMapper>
     </li>
 </comps>

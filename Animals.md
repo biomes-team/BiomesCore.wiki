@@ -166,3 +166,19 @@ Predators with `BiomesCore.CompProperties_LurePrey` will attract prey and wait b
     </li>
 </comps>
 ```
+
+### CompHarvestAnimalProduct
+
+Creatures with `BiomesCore.CompProperties_HarvestAnimalProduct` will produce something over time, that can be harvested by animal handlers.
+
+```xml
+<comps>
+    <li Class="BiomesCore.CompProperties_HarvestAnimalProduct">
+        <thingDef>BMT_XyrionTail</thingDef> <!-- Thing to be produced -->
+        <harvestIntervalDays>6</harvestIntervalDays> <!-- Number of days until the resource is produced. -->
+        <baseResourceAmount>40</baseResourceAmount> <!-- Base amount of the resource, will be scaled by animal body size. -->
+        <!-- LanguageData string to use for reporting resource growth to the user when the animal is selected. -->
+        <resourceGrowthReportString>BMT_XyrionTailGrowth</resourceGrowthReportString>
+    </li>
+</comps>
+```

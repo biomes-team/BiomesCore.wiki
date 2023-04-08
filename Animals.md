@@ -198,7 +198,7 @@ If the animal is also an egg layer, their `CompProperties_EggLayer` must have an
 
 ```xml
 <li Class="CompProperties_EggLayer">
-	<eggFertilizedDef>BMT_EggAcidSlugFertilized</eggFertilizedDef>
+	<eggLayFemaleOnly>false</eggLayFemaleOnly>
 	...
 ```
 

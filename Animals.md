@@ -196,11 +196,11 @@ This ThinkTreeDef will make animals use simultaneous hermaphroditic reproduction
 
 If the animal is also an egg layer, their `CompProperties_EggLayer` must have an additional node called `eggLayFemaleOnly`:
 
-`<li Class="CompProperties_EggLayer">
+```<li Class="CompProperties_EggLayer">
 	<eggFertilizedDef>BMT_EggAcidSlugFertilized</eggFertilizedDef>
 	<eggLayIntervalDays>18</eggLayIntervalDays>
 	<eggProgressUnfertilizedMax>0.5</eggProgressUnfertilizedMax>
 	<eggCountRange>1~1</eggCountRange>
 	<eggLayFemaleOnly>false</eggLayFemaleOnly>
-</li>
+</li>```
 

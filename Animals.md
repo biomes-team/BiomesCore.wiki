@@ -188,19 +188,21 @@ Creatures with `BiomesCore.CompProperties_HarvestAnimalProduct` will produce som
 This ThinkTreeDef will make animals use simultaneous hermaphroditic reproduction. To use it, the following node must be added to the `<race>` of the animal:
 
 ```xml
-	<race>
-		<thinkTreeMain>BMT_HermaphroditicAnimal</thinkTreeMain>
-		<hasGenders>false</hasGenders>
-		...
+<race>
+	<thinkTreeMain>BMT_HermaphroditicAnimal</thinkTreeMain>
+	<hasGenders>false</hasGenders>
+	...
 ```
 
 If the animal is also an egg layer, their `CompProperties_EggLayer` must have an additional node called `eggLayFemaleOnly`:
 
-```<li Class="CompProperties_EggLayer">
+```xml
+<li Class="CompProperties_EggLayer">
 	<eggFertilizedDef>BMT_EggAcidSlugFertilized</eggFertilizedDef>
 	<eggLayIntervalDays>18</eggLayIntervalDays>
 	<eggProgressUnfertilizedMax>0.5</eggProgressUnfertilizedMax>
 	<eggCountRange>1~1</eggCountRange>
 	<eggLayFemaleOnly>false</eggLayFemaleOnly>
-</li>```
+</li>
+```
 

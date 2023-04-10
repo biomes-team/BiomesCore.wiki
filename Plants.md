@@ -63,3 +63,34 @@ Icy
 
 `<needsRest>true</needsRest>` Controls whether your plant has a resting period at all.
 
+# ThingComps
+
+### CompPlantGraphicPerBiome
+
+Plants with this comp can have different graphics in different biomes.
+
+```
+<li Class="BiomesCore.ThingComponents.CompProperties_CompPlantGraphicPerBiome">
+	<graphicsPerBiome>
+		<li Class="BiomesCore.ThingComponents.BiomeGraphics">
+			<biomes>
+				<li>BMT_CrystalCaverns</li>
+				<li>BMT_FungalForest</li>
+				<li>BMT_EarthenDepths</li>
+			</biomes>
+			<graphicPath>BMT_Caverns/Things/Plant/Gauranlen/GauranlenMushroomPod</graphicPath>
+			<sowingGraphicPath>Things/Plant/CornPlant_Immature</sowingGraphicPath>
+			<leaflessGraphicPath>Things/Plant/Ambrosia_Leafless</leaflessGraphicPath>
+			<immatureGraphicPath>Things/Plant/Ambrosia_Immature</immatureGraphicPath>
+			<pollutedGraphicPath>Things/Plant/ShrubLow_Polluted</pollutedGraphicPath>
+		</li>
+		<li Class="BiomesCore.ThingComponents.BiomeGraphics">
+			<biomes>
+				<li>TemperateForest</li>
+				<li MayRequire="biomesteam.biomesislands">BiomesIslands_TemperateIsland</li>
+			</biomes>
+			<graphicPath>BMT_Caverns/Things/Plant/Gauranlen/GauranlenTemperatePod</graphicPath>
+		</li>
+	</graphicsPerBiome>
+</li>
+```

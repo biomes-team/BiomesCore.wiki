@@ -69,7 +69,7 @@ Icy
 
 Plants with this comp can have different graphics in different biomes.
 
-```
+```xml
 <li Class="BiomesCore.ThingComponents.CompProperties_CompPlantGraphicPerBiome">
 	<graphicsPerBiome>
 		<li Class="BiomesCore.ThingComponents.BiomeGraphics">

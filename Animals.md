@@ -182,6 +182,37 @@ Creatures with `BiomesCore.CompProperties_HarvestAnimalProduct` will produce som
     </li>
 </comps>
 ```
+### CompProperties_CompSleepGraphic
+
+The creature will use an alternate graphic when it sleeps.
+
+```xml
+<comps>
+  <li Class="BiomesCore.ThingComponents.CompProperties_CompSleepGraphic">
+    <!-- Only change the graphic when the creature is sleeping under a roof. -->
+    <roofedOnly>true</roofedOnly>
+    <!-- Graphic to use for each life stage when the creature is sleeping. -->
+    <sleepGraphicData>
+      <li>
+        <graphicClass>Graphic_Single</graphicClass>
+        <texPath>BMT_Caverns/Things/Animal/Brownbat/Bat_Hanging</texPath>
+        <drawSize>0.8</drawSize>
+      </li>
+      <li>
+        <graphicClass>Graphic_Single</graphicClass>
+        <texPath>BMT_Caverns/Things/Animal/Brownbat/Bat_Hanging</texPath>
+        <drawSize>1.0</drawSize>
+      </li>
+      <li>
+        <graphicClass>Graphic_Single</graphicClass>
+        <texPath>BMT_Caverns/Things/Animal/Brownbat/Bat_Hanging</texPath>
+        <drawSize>1.2</drawSize>
+      </li>
+    </sleepGraphicData>
+  </li>
+</comps>
+```
+
 
 ### BMT_HermaphroditicAnimal
 

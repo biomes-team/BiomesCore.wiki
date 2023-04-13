@@ -182,7 +182,7 @@ Creatures with `BiomesCore.CompProperties_HarvestAnimalProduct` will produce som
     </li>
 </comps>
 ```
-### CompProperties_CompSleepGraphic
+### CompSleepGraphic
 
 The creature will use an alternate graphic when it sleeps.
 

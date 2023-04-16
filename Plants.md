@@ -109,7 +109,7 @@ Plants with this comp and not dying, begin to pollute the area at a set percenta
 
 ### CompPlantReleaseGas
 
-Plants with this comp begin to release rimworld hardcoded gas (BlindSmoke, ToxGas, RotStink and maybe Unused) at a set percentage of growth and in a set area, dependent of its growth, with an effect.
+Plants with this comp begin to release rimworld hardcoded gas (BlindSmoke, [MayRequireBiotech] ToxGas, RotStink and maybe Unused) at a set percentage of growth and in a set area, dependent of its growth, with an effect.
 
 ```xml
 <li Class="BiomesCore.CompProperties_PlantReleaseGas">

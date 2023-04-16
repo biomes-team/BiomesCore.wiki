@@ -178,7 +178,7 @@ Optional elements are:
 <damageAmountBase> <armorPenetrationBase> <damageFalloff> <propagationSpeed> <chanceToStartFire>
 
 <preExplosionSpawnThingDef> <preExplosionSpawnChance> <preExplosionSpawnThingCount>
-<postExplosionSpawnThingDef> <postExplosionSpawnChance> <postExplosionSpawnThingCount> <postExplosionGasType>
+<postExplosionSpawnThingDef> <postExplosionSpawnChance> <postExplosionSpawnThingCount>
 <postExplosionGasType>
 
 <requiredDamageTypeToExplode> <explodeOnKilled>

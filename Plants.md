@@ -164,14 +164,15 @@ Like in compExplosive, there are many pre and post explosion settings and they b
 
 Elemants needed are:
 ```
-<Proxitarget> What thingDef will trigger the explosion.
-<Proxiradius> In what radius will it trigger.
+<proxiTarget> or <proxiGroup> What thingDef or ThingRequestGroup will trigger the explosion.
+<proxiRadius> In what radius will it trigger.
 <growthProgress> At what growth percentage will it activate.
 <explosiveDamageType> What DamageDefOf damage type is used in the explosion.
 <explosiveRadius> What radius will the explosion be, reduced by lower growth of the plant.
 ```
 Optional elements are:
 ```
+<minBodySize> What Pawns (ThingRequestGroup) minimum body size will trigger the explosion.
 <growthAfterExplosion> set the growth of thee plant after explosion.
 <applyDamageToExplosionCellsNeighbors>
 

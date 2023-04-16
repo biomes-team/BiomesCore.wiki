@@ -233,3 +233,15 @@ If the animal is also an egg layer, their `CompProperties_EggLayer` must have an
 	...
 ```
 
+### CompCorpseThingSpawner
+
+Spawn a thingDef and filthDef with a set amount and DeSpawn the Corpse at pawns death.
+
+```xml
+<li Class="BiomesCore.CompProperties_CorpseThingSpawner">
+    <thingDef>BMT_GelatinousRaptorDessicated</thingDef>
+    <resourceAmount>1</resourceAmount>
+    <filthDef>Filth_GelatinousSlime</filthDef>
+    <filthAmount>10</filthAmount>
+</li>
+```

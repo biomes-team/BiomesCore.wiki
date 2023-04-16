@@ -174,6 +174,7 @@ Optional elements are:
 ```
 <minBodySize> What Pawns (ThingRequestGroup) minimum body size will trigger the explosion.
 <growthAfterExplosion> set the growth of thee plant after explosion.
+<detonateOnDamageTaken> same as startWickOnDamageTaken, but without the wick.
 <applyDamageToExplosionCellsNeighbors>
 
 <damageAmountBase> <armorPenetrationBase> <damageFalloff> <propagationSpeed> <chanceToStartFire>

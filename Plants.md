@@ -94,3 +94,94 @@ Plants with this comp can have different graphics in different biomes.
 	</graphicsPerBiome>
 </li>
 ```
+
+### CompPlantPolluteOverTime
+
+Plants with this comp and not dying, begin to pollute the area at a set percentage of growth at set times per day.
+¡¡Absolutely needs Biotech as a prerequisite!!
+
+```xml
+<li MayRequire="Ludeon.RimWorld.Biotech" Class="BiomesCore.CompProperties_PlantPolluteOverTime">
+	<cellsToPollutePerDay>6</cellsToPollutePerDay>
+	<growthProgress>1</growthProgress>
+</li>
+```
+
+### CompPlantReleaseGas
+
+Plants with this comp begin to release rimworld hardcoded gas (BlindSmoke, ToxGas, RotStink and maybe Unused) at a set percentage of growth and in a set area, dependent of its growth, with an effect.
+
+```xml
+<li Class="BiomesCore.CompProperties_PlantReleaseGas">
+	<gasType>RotStink</gasType>
+	<cellsToFill>3</cellsToFill>
+	<effecterReleasing>GasReleasing</effecterReleasing>
+	<growthProgress>0.6</growthProgress>
+</li>
+```
+
+### CompPlantReleaseSpore
+
+Plants with this comp begin to spawn a mote (overlayed graphic- thing) at a set percentage of growth and in a set area, dependent of its growth. This plant adds a hediff in this area to bodyparts of pawns with the fleshtype flesh (animals, with humans, without insectoids or mechanoids). The hediff percentage will be calculated as shown below.
+
+``` baseSeverity * plant growth * (1 - pawn toxic environment resistance) ```
+
+```xml
+<li Class="BiomesCore.CompProperties_PlantReleaseSpore">
+	<moteDef>Mote_SkulltopSpores</moteDef>
+	<hediffDef>BMT_HediffSkulltopSpores</hediffDef>
+	<partsToAffect>
+		<li>Lung</li>
+	</partsToAffect>
+	<countToAffect>2</countToAffect>
+	<cellsToFill>2</cellsToFill>
+	<baseSeverity>0.2</baseSeverity>
+	<growthProgress>0.1</growthProgress>
+</li>
+```
+
+### CompPlantProximityExplosive
+
+Plants with this comp combine the compProximityFuse with the compExplosive and with a growth query, but without the wick effect.
+Like in compExplosive, there are many pre and post explosion settings.
+
+```xml
+<li Class="BiomesCore.CompProperties_PlantProximityExplosive">
+	<explosiveRadius>4.9</explosiveRadius>
+	<explosiveDamageType>Extinguish</explosiveDamageType>
+	<postExplosionSpawnThingDef>Filth_Water</postExplosionSpawnThingDef>
+	<postExplosionSpawnChance>1</postExplosionSpawnChance>
+	<postExplosionSpawnThingCount>1</postExplosionSpawnThingCount>
+	<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+	<explosionEffect>ExtinguisherExplosion</explosionEffect>
+	<explosionSound>BMT_WaterSplash</explosionSound>
+	<Proxitarget>Fire</Proxitarget>
+	<Proxiradius>4.9</Proxiradius>
+	<growthProgress>0.6</growthProgress>
+	<growthAfterExplosion>0.4</growthAfterExplosion>
+</li>
+```
+
+Elemants needed are:
+```
+<Proxitarget> What thingDef will trigger the explosion.
+<Proxiradius> In what radius will it trigger.
+<growthProgress> At what growth percentage will it activate.
+<explosiveDamageType> What DamageDefOf damage type is used in the explosion.
+<explosiveRadius> What radius will the explosion be, reduced by lower growth of the plant.
+```
+Optional elements are:
+```
+<growthAfterExplosion> set the growth of thee plant after explosion.
+<applyDamageToExplosionCellsNeighbors>
+
+<damageAmountBase> <armorPenetrationBase> <damageFalloff> <propagationSpeed> <chanceToStartFire>
+
+<preExplosionSpawnThingDef> <preExplosionSpawnChance> <preExplosionSpawnThingCount>
+<postExplosionSpawnThingDef> <postExplosionSpawnChance> <postExplosionSpawnThingCount> <postExplosionGasType>
+<postExplosionGasType>
+
+<requiredDamageTypeToExplode> <explodeOnKilled>
+
+<explosionEffect> <explosionSound> <doVisualEffects>
+```

@@ -213,6 +213,23 @@ The creature will use an alternate graphic when it sleeps.
 </comps>
 ```
 
+### CompDefensiveReaction
+
+When an animal with this comp is attacked, it will apply a Hediff to itself for a configurable duration, and also change its graphic. This is for example used for snails (retracting into their shell) or Pillbugs rolling up for defense.
+
+```xml
+<comps>
+    <li Class="BiomesCore.CompProperties_DefensiveReaction">
+        <duration>500</duration> <!-- duration in ticks -->
+        <minPain>0</minPain> <!-- minimum amount of pain required to trigger the reaction -->
+        <graphicSuffix>Shell</graphicSuffix> <!-- suffix applied to the normal texPath of the pawn's graphics -->
+        <useMultiGraphic>false</useMultiGraphic> <!-- is the defense graphic multi-directional, defaults to false -->
+        <hediffs> <!-- a list of hediffs to apply -->
+            <li>BMT_GiantSnailDefense</li>
+        </hediffs>
+    </li>
+</comps>
+```
 
 ### BMT_HermaphroditicAnimal
 

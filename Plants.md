@@ -143,7 +143,7 @@ Plants with this comp begin to spawn a mote (overlayed graphic- thing) at a set 
 ### CompPlantProximityExplosive
 
 Plants with this comp combine the compProximityFuse with the compExplosive and with a growth query, but without the wick effect.
-Like in compExplosive, there are many pre and post explosion settings.
+Like in compExplosive, there are many pre and post explosion settings and they behave the same as in Rimworld (Vanilla / Core).
 
 ```xml
 <li Class="BiomesCore.CompProperties_PlantProximityExplosive">

@@ -61,6 +61,8 @@ Icy
 # Other Plant Control
 `<growingHours>0.25~0.8</growingHours>` This tag controls when your plant grows and when its rest period is. If you leave out this tag, it will default to vanilla growing hours. Use this for nocturnal plants!
 
+`<optimalTemperature>6~42</optimalTemperature>` Controls the optimal temperature range for the growth of this plant. If the temperature is too far outside of the range, the plant will not grow at all.
+
 `<needsRest>true</needsRest>` Controls whether your plant has a resting period at all.
 
 # ThingComps

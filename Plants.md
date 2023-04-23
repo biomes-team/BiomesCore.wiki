@@ -63,6 +63,8 @@ Icy
 
 `<optimalTemperature>6~42</optimalTemperature>` Controls the optimal temperature range for the growth of this plant. If the temperature is too far outside of the range, the plant will not grow at all.
 
+If the base temperature of the biome is too far from the vanilla values, it might also be necessary to set `<alwaysGrowthSeason>true</alwaysGrowthSeason>` in the BiomesMap.
+
 `<needsRest>true</needsRest>` Controls whether your plant has a resting period at all.
 
 # ThingComps

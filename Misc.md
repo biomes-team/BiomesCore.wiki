@@ -47,7 +47,7 @@ Preview:
 
 The thing will periodically spawn a pawn around it. Spawned pawns will follow their spawner thing, but are not hostile to colonists. This pawn can also be applied to animals.
 
-```
+```xml
 <li Class="BiomesCore.ThingComponents.CompProperties_CompAnimalsAroundThing">
         <!-- Pawn to spawn. -->
 	<pawnDef>BMT_Jellypot</pawnDef> 
@@ -61,4 +61,17 @@ The thing will periodically spawn a pawn around it. Spawned pawns will follow th
         <!-- Sound to play when a new pawn is created. -->
 	<spawnSound>Hive_Spawn</spawnSound>
 </li>
+```
+
+### CompTerrainRecolour
+
+When this thing spawns or is loaded, it will take its color from the terrain under it. Since this comp is intended for static things such as buildings, it will never change its color if it gets moved. Using this comp requires adding the `CompColorable` comp too.
+
+```xml
+<comps>
+	<li>
+		<compClass>CompColorable</compClass>
+	</li>
+	<li Class="BiomesCore.ThingComponents.CompProperties_CompTerrainRecolor" />
+</comps>
 ```

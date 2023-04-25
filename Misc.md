@@ -76,12 +76,14 @@ When this thing spawns or is loaded, it will take its color from the terrain und
 </comps>
 ```
 
-### CompChunksOnKilled
+### DropChunksWhenDestroyed
 
 When this thing is destroyed or deconstructed, it will generate a random number of chunks around it. The type of these chunks depends on the terrain type in which the thing was standing before being destroyed.
 
 ```xml
-<li Class="BiomesCore.ThingComponents.CompProperties_CompChunksOnKilled">
-	<chunkCountRange>0~2</chunkCountRange>
-</li>
+<modExtensions>
+	<li Class="BiomesCore.DefModExtensions.DropChunksWhenDestroyed">
+		<chunkCountRange>1~2</chunkCountRange>
+	</li>
+</modExtensions>
 ```

@@ -67,37 +67,34 @@ If the base temperature of the biome is too far from the vanilla values, it migh
 
 `<needsRest>true</needsRest>` Controls whether your plant has a resting period at all.
 
-# ThingComps
+# DefModExtensions
 
-### CompPlantGraphicPerBiome
+### BiomesCore.DefModExtensions.Biomes_PlantControl
 
-Plants with this comp can have different graphics in different biomes.
+Plants with this `DefModExtension` can have different graphics in different biomes. They can also force using the immature graphic when the plant is not fully grown. Usually, the immature graphic is only used for harvestable plants before they can be harvested.
+
+Using this `DefModExtension` also requires adding `<thingClass>BMT.BiomesPlant</thingClass>` to the plant.
 
 ```xml
-<li Class="BiomesCore.ThingComponents.CompProperties_CompPlantGraphicPerBiome">
-	<graphicsPerBiome>
-		<li Class="BiomesCore.ThingComponents.BiomeGraphics">
-			<biomes>
-				<li>BMT_CrystalCaverns</li>
-				<li>BMT_FungalForest</li>
-				<li>BMT_EarthenDepths</li>
-			</biomes>
-			<graphicPath>BMT_Caverns/Things/Plant/Gauranlen/GauranlenMushroomPod</graphicPath>
-			<sowingGraphicPath>Things/Plant/CornPlant_Immature</sowingGraphicPath>
-			<leaflessGraphicPath>Things/Plant/Ambrosia_Leafless</leaflessGraphicPath>
-			<immatureGraphicPath>Things/Plant/Ambrosia_Immature</immatureGraphicPath>
-			<pollutedGraphicPath>Things/Plant/ShrubLow_Polluted</pollutedGraphicPath>
-		</li>
-		<li Class="BiomesCore.ThingComponents.BiomeGraphics">
-			<biomes>
-				<li>TemperateForest</li>
-				<li MayRequire="biomesteam.biomesislands">BiomesIslands_TemperateIsland</li>
-			</biomes>
-			<graphicPath>BMT_Caverns/Things/Plant/Gauranlen/GauranlenTemperatePod</graphicPath>
-		</li>
-	</graphicsPerBiome>
-</li>
+<thingClass>BMT.BiomesPlant</thingClass>
+<modExtensions>
+	<li Class="BiomesCore.DefModExtensions.CustomGraphicsPlantDef">
+		<forceUseImmature>true</forceUseImmature>
+		<graphicsPerBiome>
+			<li Class="BiomesCore.DefModExtensions.BiomeGraphics">
+				<biomes>
+					<li>BMT_CrystalCaverns</li>
+					<li>BMT_FungalForest</li>
+					<li>BMT_EarthenDepths</li>
+				</biomes>
+				<graphicPath>BMT_Caverns/Things/Plant/Animu/Animushroom</graphicPath>
+			</li>
+		</graphicsPerBiome>
+	</li>
+</modExtensions>
 ```
+
+# ThingComps
 
 ### CompPlantPolluteOverTime
 

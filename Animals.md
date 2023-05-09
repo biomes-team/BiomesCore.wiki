@@ -85,7 +85,7 @@ In addition to the comp, this also requires the flag in AnimalControl to be set.
 </modExtensions>
 <comps>
     <li Class="BiomesCore.CompProperties_CustomThingEater">
-        <filthNutrition>0.3</filthNutrition> <!-- Will eat any kind of organic filth and gain 0.3 nutrition from it. -->
+        <filthNutrition>0.3</filthNutrition> <!-- Will eat any kind of filth and gain 0.3 nutrition from it. -->
         <thingsToNutritionMapper>
             <li>Filth_RubbleRock~2</li> <!-- will eat rock rubble and gain 2 nutrition from it. -->
             <li>Filth_Slime~2</li> <!-- will eat slime and gain 2 nutrition from it. This overrides the filthNutrition value. -->

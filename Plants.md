@@ -96,6 +96,8 @@ Using this `DefModExtension` also requires adding `<thingClass>BMT.BiomesPlant</
 
 # ThingComps
 
+All comps require `<tickerType>Normal</tickerType>`
+
 ### CompPlantPolluteOverTime
 
 Plants with this comp and not dying, begin to pollute the area at a set percentage of growth at set times per day.
@@ -163,7 +165,7 @@ Like in compExplosive, there are many pre and post explosion settings and they b
 </li>
 ```
 
-Elemants needed are:
+Elements needed are:
 ```
 <proxiTarget> or <proxiGroup> What thingDef or ThingRequestGroup will trigger the explosion.
 <proxiRadius> In what radius will it trigger.

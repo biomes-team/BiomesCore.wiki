@@ -108,6 +108,10 @@ In addition to the comp, this also requires the flag in AnimalControl to be set.
 <comps>
     <li Class="BiomesCore.CompProperties_BottomFeeder">
         <feedingTerrainTag>Water</feedingTerrainTag>
+        <effecterDef>EatFish</effecterDef>
+        <shouldGlow>true</shouldGlow> <!-- for this to work, you need to give them the comp "CompProperties_DefaultOffGlower" -->
+        <eatWhileMoving>true</eatWhileMoving> <!-- for "filter feeding" behaviour -->
+        <foodGainPerTick>0.002</foodGainPerTick>
     </li>
 </comps>
 ```

@@ -70,6 +70,19 @@ Animal control allows for making a creature feed on blood from living creatures,
     </li>
 </modExtensions>
 ```
+1.5 Only:
+
+Added to ThingDef of predators.
+```xml
+<modExtensions>
+    <li Class="BiomesCore.DefModExtensions.Biomes_AnimalControl" MayRequire="BiomesTeam.BiomesCore">
+	<!-- Allows you to limit predators in the choice of animals they can hunt. Any ThingDefs. -->
+        <canHuntOnlyOnDefs>
+	   <li>Cat</li>
+	</canHuntOnlyOnDefs>
+    </li>
+</modExtensions>
+```
 
 ### CompCustomThingEater
 

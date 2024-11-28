@@ -87,3 +87,18 @@ When this thing is destroyed or deconstructed, it will generate a random number 
 	</li>
 </modExtensions>
 ```
+
+### StuffQualityOffset
+
+Apply an offset to the quality of any item creafted and any building constructed from this material.
+Optionally, set a minimum and maximum quality for anything created from this material.
+
+```xml
+<modExtensions>
+	<li Class="BiomesCore.DefModExtensions.StuffQualityOffset">
+		<qualityOffset>-1</qualityOffset>
+		<minQuality>Awful</qualityOffset>
+		<maxQuality>Excellent</qualityOffset>
+	</li>
+</modExtensions>
+```

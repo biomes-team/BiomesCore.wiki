@@ -126,3 +126,49 @@ Spawns creatures upon pawn death. Example XML below to show usage
     </comps>
   </HediffDef>
 ```
+
+### CompProperties_HiveSpawner
+
+
+```xml
+<ThingDef ParentName="BuildingNaturalBase">
+	<defName>Hive</defName>
+	<label>hive</label>
+	<description>A hive of giant insects.</description>
+	<thingClass>Building</thingClass>
+	<graphicData>
+		<texPath>ThingDefs/NewHive</texPath>
+		<graphicClass>Graphic_Random</graphicClass>
+		<drawSize>4,4</drawSize>
+	</graphicData>
+	<altitudeLayer>Building</altitudeLayer>
+	<rotatable>false</rotatable>
+	<fillPercent>0.5</fillPercent>
+	<statBases>
+		<MaxHitPoints>230</MaxHitPoints>
+		<Flammability>0.5</Flammability>
+	</statBases>
+	<pathCost>42</pathCost>
+	<receivesSignals>true</receivesSignals>
+	<blockWind>true</blockWind>
+	<tickerType>Normal</tickerType>
+	<passability>PassThroughOnly</passability>
+	<comps>
+		<li Class="BiomesCore.CompProperties_HiveSpawner">
+			<spawnablePawnKinds>
+				<!-- Any number of PawnKindDefs. A random one is selected upon spawn. -->
+				<li>PAWN_KIND_DEFNAME</li>
+			</spawnablePawnKinds>
+			<spawnSound>Hive_Spawn</spawnSound>
+			<!-- If greater than 0, then when the hive first spawns, the hive will immediately spawn the specified number of insects. -->
+			<initialPawnCount>0</initialPawnCount>
+			<maxPawnCount>3</maxPawnCount>
+			<pawnSpawnIntervalDays>5~9</pawnSpawnIntervalDays>
+			<defendRadius>7</defendRadius>
+			<!-- The faction to which the insect will belong. The faction is mandatory, since without it the AI ​​most likely will not work. -->
+			<faction>Insect</faction>
+			<!-- In theory, a custom faction is not needed. And the hive can easily work with the vanilla faction. -->
+		</li>
+	</comps>
+</ThingDef>
+```

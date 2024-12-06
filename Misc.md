@@ -160,6 +160,8 @@ Spawns creatures upon pawn death. Example XML below to show usage
 				<li>PAWN_KIND_DEFNAME</li>
 			</spawnablePawnKinds>
 			<spawnSound>Hive_Spawn</spawnSound>
+                        <!-- If not empty, spawns the specified pawn after being killed. -->
+			<pawnKindSpawnAfterKill></pawnKindSpawnAfterKill>
 			<!-- If greater than 0, then when the hive first spawns, the hive will immediately spawn the specified number of insects. -->
 			<initialPawnCount>0</initialPawnCount>
 			<maxPawnCount>3</maxPawnCount>

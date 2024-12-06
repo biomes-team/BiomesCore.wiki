@@ -164,7 +164,10 @@ Spawns creatures upon pawn death. Example XML below to show usage
 			<initialPawnCount>0</initialPawnCount>
 			<maxPawnCount>3</maxPawnCount>
 			<pawnSpawnIntervalDays>5~9</pawnSpawnIntervalDays>
+                        <!-- Radius for attacking a enemy. Most likely it is calculated from the pawn, not from the hive. -->
 			<defendRadius>7</defendRadius>
+                        <!-- Patrol radius. Should be calculated from the hive. -->
+			<wanderRadius>6</wanderRadius>
 			<!-- The faction to which the insect will belong. The faction is mandatory, since without it the AI ​​most likely will not work. -->
 			<faction>Insect</faction>
 			<!-- In theory, a custom faction is not needed. And the hive can easily work with the vanilla faction. -->

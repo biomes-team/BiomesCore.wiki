@@ -94,6 +94,19 @@ Using this `DefModExtension` also requires adding `<thingClass>BMT.BiomesPlant</
 </modExtensions>
 ```
 
+
+### BiomesCore.DefModExtensions.PlantHarvestMemoryExtension
+
+Plants with this `DefModExtension` give the harvesting pawn a ThoughDef memory upon harvesting.
+
+```xml
+<modExtensions>
+	<li Class="BiomesCore.DefModExtensions.PlantHarvestMemoryExtension">
+		<ThoughtDef>AteWithoutTable</ThoughtDef>
+	</li>
+</modExtensions>
+```
+
 # ThingComps
 
 All comps require `<tickerType>Normal</tickerType>`
@@ -116,6 +129,32 @@ Plants with this comp begin to release rimworld hardcoded gas (BlindSmoke, [MayR
 
 ```xml
 <li Class="BiomesCore.CompProperties_PlantReleaseGas">
+	<gasType>RotStink</gasType>
+	<cellsToFill>3</cellsToFill>
+	<effecterReleasing>GasReleasing</effecterReleasing>
+	<growthProgress>0.6</growthProgress>
+</li>
+```
+
+### CompPlantReleaseGasOnDeath
+
+Plants with this comp release rimworld hardcoded gas (BlindSmoke, [MayRequireBiotech] ToxGas, RotStink and maybe Unused) upon death in a set area, after reaching the defined growthProgress of the plant, with an effect.
+
+```xml
+<li Class="BiomesCore.CompProperties_PlantReleaseGasOnDeath">
+	<gasType>RotStink</gasType>
+	<cellsToFill>3</cellsToFill>
+	<effecterReleasing>GasReleasing</effecterReleasing>
+	<growthProgress>0.6</growthProgress>
+</li>
+```
+
+### CompPlantReleaseGasOnDamage
+
+Plants with this comp release rimworld hardcoded gas (BlindSmoke, [MayRequireBiotech] ToxGas, RotStink and maybe Unused) upon damage in a set area, after reaching the defined growthProgress of the plant, with an effect. Very similar to CompPlantReleaseGasOnDeath, but triggers every time damage is taken.
+
+```xml
+<li Class="BiomesCore.CompProperties_PlantReleaseGasOnDamage">
 	<gasType>RotStink</gasType>
 	<cellsToFill>3</cellsToFill>
 	<effecterReleasing>GasReleasing</effecterReleasing>

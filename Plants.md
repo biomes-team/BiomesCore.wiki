@@ -229,29 +229,3 @@ Optional elements are:
 
 <explosionEffect> <explosionSound> <doVisualEffects>
 ```
-
-### CompPlantReleaseGasOnDeath
-
-Makes a given plant release gas on death. 
-
-```xml
-<li Class="BiomesCore.ThingComponents.CompProperties_PlantReleaseGasOnDeath">
-	<gasType>ToxGas</gasType>
-	<cellsToFill>2</cellsToFill>
-	<effecterReleasing>ToxGasReleasing</effecterReleasing>
-	<growthProgress>1</growthProgress>
-<li>
-```
-
-### CompPlantReleaseGasOnDamage
-
-Makes a given plant release gas when damaged.
-
-```xml
-<li Class="BiomesCore.ThingComponents.CompProperties_PlantReleaseGasOnDamage">
-	<gasType>ToxGas</gasType>
-	<cellsToFill>2</cellsToFill>
-	<effecterReleasing>ToxGasReleasing</effecterReleasing>
-	<growthProgress>1</growthProgress>
-<li>
-```

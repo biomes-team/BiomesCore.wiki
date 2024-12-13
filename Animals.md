@@ -279,3 +279,65 @@ Spawn a thingDef and filthDef with a set amount and DeSpawn the Corpse at pawns 
     <filthAmount>10</filthAmount>
 </li>
 ```
+
+### CompExplodeOnDeath
+
+Makes a given animal explode on death. Supports parameters available in vanilla's `CompProperties_Explosive`.
+
+```xml
+<li Class="BiomesCore.ThingComponents.CompProperties_ExplodeOnDeath">
+	<explosiveRadius>2.66</explosiveRadius>
+	<explosiveDamageType>ToxGas</explosiveDamageType>
+	<postExplosionGasType>ToxGas</postExplosionGasType>
+</li>
+```
+
+### CompDieOnDamage
+
+Gives a given animal a chance of dying when damaged.
+
+```xml
+<li Class="BiomesCore.ThingComponents.CompProperties_DieOnDamage">
+	<procChance>0.55</procChance>
+</li>
+```
+
+### CompSpawnGasOnTakeDamage
+
+Makes a given animal spawn gas when damaged.
+
+```xml
+<li Class="BiomesCore.ThingComponents.CompProperties_SpawnGasOnTakeDamage">
+	<gasType>RotStink</gasType>
+	<chance>0.75</chance>
+	<amount>255</amount>
+</li>
+```
+
+### CompetitionHunterModExtension
+
+A ModExtension for an animal which makes a predator's species eligible for hunting. Can be activated for male and female independently and is off (false) for both genders by default.
+
+```xml
+<modExtensions>
+	<li Class="BiomesCore.DefModExtensions.CompetitionHunterModExtension">
+		<maleEnabled>true</maleEnabled>
+		<femaleEnabled>false</femaleEnabled>
+	</li>
+</modExtensions>
+```
+
+### PreferenceHunterModExtension
+
+A ModExtension for an animal which allows a list of specified thingdefs to be 1000 times more likely to be hunted than other prey when choosing what to hunt.
+
+```xml
+    <modExtensions>
+      <li Class="BiomesCore.DefModExtensions.PreferenceHunterModExtension">
+        <huntingPrefs>
+          <li>BMT_Varmot</li>
+        </huntingPrefs>
+      </li>
+    </modExtensions>
+```
+

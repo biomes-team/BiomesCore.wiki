@@ -102,7 +102,7 @@ Plants with this `DefModExtension` give the harvesting pawn a ThoughDef memory u
 ```xml
 <modExtensions>
 	<li Class="BiomesCore.DefModExtensions.PlantHarvestMemoryExtension">
-		<ThoughtDef>AteWithoutTable</ThoughtDef>
+		<memory>AteWithoutTable</memory>
 	</li>
 </modExtensions>
 ```

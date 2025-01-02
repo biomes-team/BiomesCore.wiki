@@ -107,6 +107,23 @@ Plants with this `DefModExtension` give the harvesting pawn a ThoughDef memory u
 </modExtensions>
 ```
 
+### BiomesCore.DefModExtensions.AdditionalHarvestDrops
+
+Plants with this `DefModExtension` drop additional items upon harvesting, defined below witha corresponding def and yield, working the same as the vanilla dropped item.
+
+```xml
+        <modExtensions>
+            <li Class="BiomesCore.DefModExtensions.AdditionalHarvestDrops">
+                <defs>
+                    <li>Steel</li>
+                </defs>
+                <yields>
+                    <li>20</li>
+                </yields>
+            </li>
+        </modExtensions>
+```
+
 # ThingComps
 
 All comps require `<tickerType>Normal</tickerType>`

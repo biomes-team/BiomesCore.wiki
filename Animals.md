@@ -248,7 +248,7 @@ When an animal with this comp is attacked, it will apply a Hediff to itself for 
 </comps>
 ```
 
-### BMT_HermaphroditicAnimal
+### HermaphroditicAnimal
 
 This ThinkTreeDef will make animals use simultaneous hermaphroditic reproduction. To use it, the following node must be added to the `<race>` of the animal:
 

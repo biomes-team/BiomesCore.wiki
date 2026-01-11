@@ -340,7 +340,7 @@ A ModExtension for an animal which allows a list of specified thingdefs to be 10
       </li>
     </modExtensions>
 ```
-### ModExtensionWaterWalker
+### WaterWalkerModExtension
 
 A ModExtension for an animal which makes them aquatic and unable to walk on land. They do need the water seeker and water cell cost to move properly in water though.
 

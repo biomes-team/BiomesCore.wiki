@@ -340,4 +340,26 @@ A ModExtension for an animal which allows a list of specified thingdefs to be 10
       </li>
     </modExtensions>
 ```
+### ModExtensionWaterWalker
 
+A ModExtension for an animal which makes them aquatic and unable to walk on land. They do need the water seeker and water cell cost to move properly in water though.
+
+Add this to the animal ThingDef:
+
+```xml
+<modExtensions>
+      <li Class="WaterWalker.WaterWalkerExtension"/>
+</modExtensions>
+```
+
+This will make it stuck on water.
+
+(Optional) add this to the animal ThingDef's <race>:
+
+```xml
+<waterSeeker>true</waterSeeker>
+<waterCellCost>1</waterCellCost>
+<canFishForFood>true</canFishForFood>
+```
+
+This will make it manouver quicker on water, like a water creature would, and makes it fish for food in case Odyssey is installed.

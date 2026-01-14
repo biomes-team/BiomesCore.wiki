@@ -44,6 +44,15 @@ Same modExtension as before, this time with the Oasis tag. This will generate a 
 
 [Example maps](https://imgur.com/E428jZR)
 
+the isOasis tag is gone from the BiomesMap mod extension
+new tags oasisCtrVarPct and oasisSizeMapPct as described above
+
+to actually USE those tags/spawn an oasis, this goes in the biomedef
+```xml
+<extraGenSteps>
+  <li>BMT_GenstepOasis</li>
+</extraGenSteps>
+```
 # Caverns
 
 ```xml

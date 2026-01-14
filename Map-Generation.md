@@ -44,15 +44,46 @@ Same modExtension as before, this time with the Oasis tag. This will generate a 
 
 [Example maps](https://imgur.com/E428jZR)
 
-the isOasis tag is gone from the BiomesMap mod extension
-new tags oasisCtrVarPct and oasisSizeMapPct as described above
+BiomesMap modextension:
+removed isOasis flag
+added tags: oasisOuterTerrain, oasisShoreTerrain, oasisShallowTerrain, oasisDeepTerrain
+added tag oasisCtrVarPct: % of map from center, that the center of the oasis can be. 50% would allow the oasis to be at the edge of the map, 0 would require that it's centered.
+added tag oasisSizeMapPct: approx % of map size the oasis can be. It's a range.
 
-to actually USE those tags/spawn an oasis, this goes in the biomedef
+GenSteps:
+split GenStep_Oasis into GenStep_OasisElevation and GenStep_OasisTerrain
+added defs for both of those gensteps
+
+Example of new Oasis modextension:
+```xml
+<modExtensions>
+    <li Class="BiomesCore.DefModExtensions.BiomesMap">
+
+        <oasisOuterTerrain>Soil</oasisOuterTerrain>
+        <oasisShoreTerrain>SoilRich</oasisShoreTerrain>
+        <oasisShallowTerrain>WaterShallow</oasisShallowTerrain>
+        <oasisDeepTerrain>WaterDeep</oasisDeepTerrain>
+
+        <oasisCtrVarPct>15</oasisCtrVarPct>
+        <oasisSizeMapPct>40~70</oasisSizeMapPct>
+        
+        <overlayTexturePath>BMT_Oasis/World/MapGraphics/Oasis</overlayTexturePath>
+    </li>
+</modExtensions>
+```
+It's still the BiomesMap modextension but using all the new tags
 ```xml
 <extraGenSteps>
-  <li>BMT_GenstepOasis</li>
+  <li>BMT_GenstepOasisElevation</li>
+  <li>BMT_GenstepOasisTerrain</li>
 </extraGenSteps>
-```
+``` 
+New gensteps used like this
+BMT_GenstepOasisElevation - makes mountains lower inside the oasis and slightly higher outside the oasis
+BMT_GenstepOasisTerrain - generates the terrain of the oasis 
+The 2 gensteps are linked, so the center point and size will be shared between them for any given map
+
+
 # Caverns
 
 ```xml

@@ -354,7 +354,7 @@ Add this to the animal ThingDef:
 
 This will make it stuck on water.
 
-(Optional) add this to the animal ThingDef's <race>:
+(Optional) add this to the animal ThingDef's `<race>`:
 
 ```xml
 <waterSeeker>true</waterSeeker>

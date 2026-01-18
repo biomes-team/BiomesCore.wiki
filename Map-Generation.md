@@ -63,8 +63,8 @@ Example of new Oasis modextension:
 		<oasisShallowTerrain>WaterShallow</oasisShallowTerrain>
 		<oasisDeepTerrain>WaterDeep</oasisDeepTerrain>
 
-		<oasisCtrVarPct>20</oasisCtrVarPct>			<!-- max distance from center of map, as a % of map size -->		
-		<oasisSizeMapPct>20~55</oasisSizeMapPct>		<!-- oasis size, as % of map size. Does not include shore terrain(s) -->
+		<oasisCtrVarPct>.20</oasisCtrVarPct>			<!-- max distance from center of map, as a % of map size -->		
+		<oasisSizeMapPct>.20~.55</oasisSizeMapPct>		<!-- oasis size, as % of map size. Does not include shore terrain(s) -->
 
 		<oasisShallowPct>0.6</oasisShallowPct>			<!-- % of oasis to be shallow water. 0-1 -->
 		<oasisShorePct>0.3</oasisShorePct>			<!-- width of shore terrain, as a % of oasis size -->

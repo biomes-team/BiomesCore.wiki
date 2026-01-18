@@ -32,6 +32,8 @@ Add this to your BiomeDef to make it generate as an island:
 
 # Oasis
 
+## 1.5 and earlier
+
 ```xml
 <modExtensions>
 <li Class="BiomesCore.DefModExtensions.BiomesMap">
@@ -44,42 +46,37 @@ Same modExtension as before, this time with the Oasis tag. This will generate a 
 
 [Example maps](https://imgur.com/E428jZR)
 
-BiomesMap modextension:
-removed isOasis flag
-added tags: oasisOuterTerrain, oasisShoreTerrain, oasisShallowTerrain, oasisDeepTerrain
-added tag oasisCtrVarPct: % of map from center, that the center of the oasis can be. 50% would allow the oasis to be at the edge of the map, 0 would require that it's centered.
-added tag oasisSizeMapPct: approx % of map size the oasis can be. It's a range.
+## 1.6 and later
 
-GenSteps:
-split GenStep_Oasis into GenStep_OasisElevation and GenStep_OasisTerrain
-added defs for both of those gensteps
-
-Example of new Oasis modextension:
-```xml
-<modExtensions>
-    	<li Class="BiomesCore.DefModExtensions.BiomesMap">
-		<oasisOuterTerrain>Soil</oasisOuterTerrain>
-		<oasisShoreTerrain>SoilRich</oasisShoreTerrain>
-		<oasisShallowTerrain>WaterShallow</oasisShallowTerrain>
-		<oasisDeepTerrain>WaterDeep</oasisDeepTerrain>
-
-		<oasisCtrVarPct>.20</oasisCtrVarPct>			<!-- max distance from center of map, as a % of map size -->		
-		<oasisSizeMapPct>.20~.55</oasisSizeMapPct>		<!-- oasis size, as % of map size. Does not include shore terrain(s) -->
-
-		<oasisShallowPct>0.6</oasisShallowPct>			<!-- % of oasis to be shallow water. 0-1 -->
-		<oasisShorePct>0.3</oasisShorePct>			<!-- width of shore terrain, as a % of oasis size -->
-		<oasisOuterPct>0.2</oasisOuterPct>			<!-- width of outer terrain, as a % of oasis size -->
-		<oasisNoiseRange0_10>3~7</oasisNoiseRange0_10>		<!-- 0 is a perfect circle, 10 is a cluster of lakes -->
-	</li>
-</modExtensions>
-```
-The above modExtension configures these 2 gensteps, which should be added to your biome:
+Removed isOasis flag. Instead, add these gensteps to your biome:
 ```xml
 <extraGenSteps>
   <li>BMT_GenstepOasisElevation</li>		<!-- pushes mountains slightly out of the oasis and towards the edges of the map -->
   <li>BMT_GenstepOasisTerrain</li>		<!-- generates the actual oasis -->
 </extraGenSteps>
 ``` 
+
+The new Oasis generation is much more configurable in xml. All tags are optional, but you must use at least one terrain tag for anything to show up. Tags for size, shape, and so on will default to reasonable values. Example of new Oasis configuration:
+
+```xml
+<modExtensions>
+    	<li Class="BiomesCore.DefModExtensions.BiomesMap">
+		<oasisOuterTerrain>Soil</oasisOuterTerrain>		<!-- outermost terrain -->
+		<oasisShoreTerrain>SoilRich</oasisShoreTerrain>	
+		<oasisShallowTerrain>WaterShallow</oasisShallowTerrain>
+		<oasisDeepTerrain>WaterDeep</oasisDeepTerrain>		<!-- innermost terrain -->
+		
+		<!-- tags below show default values -->
+		<oasisCtrVarPct>.15</oasisCtrVarPct>			<!-- max distance from center of map, as a % of map size -->		
+		<oasisSizeMapPct>.45~.55</oasisSizeMapPct>		<!-- oasis size, as % of map size. Does not include shore terrain(s) -->
+
+		<oasisShallowPct>0.5</oasisShallowPct>			<!-- % of oasis to be shallow water. 0-1 -->
+		<oasisShorePct>0.2</oasisShorePct>			<!-- width of shore terrain, as a % of oasis size -->
+		<oasisOuterPct>0.2</oasisOuterPct>			<!-- width of outer terrain, as a % of oasis size -->
+		<oasisNoiseRange0_10>4~5</oasisNoiseRange0_10>		<!-- 0 is a perfect circle, 10 is a cluster of lakes -->
+	</li>
+</modExtensions>
+```
 
 
 # Caverns

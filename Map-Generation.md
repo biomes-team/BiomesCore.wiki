@@ -57,31 +57,29 @@ added defs for both of those gensteps
 Example of new Oasis modextension:
 ```xml
 <modExtensions>
-    <li Class="BiomesCore.DefModExtensions.BiomesMap">
+    	<li Class="BiomesCore.DefModExtensions.BiomesMap">
+		<oasisOuterTerrain>Soil</oasisOuterTerrain>
+		<oasisShoreTerrain>SoilRich</oasisShoreTerrain>
+		<oasisShallowTerrain>WaterShallow</oasisShallowTerrain>
+		<oasisDeepTerrain>WaterDeep</oasisDeepTerrain>
 
-        <oasisOuterTerrain>Soil</oasisOuterTerrain>
-        <oasisShoreTerrain>SoilRich</oasisShoreTerrain>
-        <oasisShallowTerrain>WaterShallow</oasisShallowTerrain>
-        <oasisDeepTerrain>WaterDeep</oasisDeepTerrain>
+		<oasisCtrVarPct>20</oasisCtrVarPct>			<!-- max distance from center of map, as a % of map size -->		
+		<oasisSizeMapPct>20~55</oasisSizeMapPct>		<!-- oasis size, as % of map size. Does not include shore terrain(s) -->
 
-        <oasisCtrVarPct>15</oasisCtrVarPct>
-        <oasisSizeMapPct>40~70</oasisSizeMapPct>
-        
-        <overlayTexturePath>BMT_Oasis/World/MapGraphics/Oasis</overlayTexturePath>
-    </li>
+		<oasisShallowPct>0.6</oasisShallowPct>			<!-- % of oasis to be shallow water. 0-1 -->
+		<oasisShorePct>0.3</oasisShorePct>			<!-- width of shore terrain, as a % of oasis size -->
+		<oasisOuterPct>0.2</oasisOuterPct>			<!-- width of outer terrain, as a % of oasis size -->
+		<oasisNoiseRange0_10>3~7</oasisNoiseRange0_10>		<!-- 0 is a perfect circle, 10 is a cluster of lakes -->
+	</li>
 </modExtensions>
 ```
-It's still the BiomesMap modextension but using all the new tags
+The above modExtension configures these 2 gensteps, which should be added to your biome:
 ```xml
 <extraGenSteps>
-  <li>BMT_GenstepOasisElevation</li>
-  <li>BMT_GenstepOasisTerrain</li>
+  <li>BMT_GenstepOasisElevation</li>		<!-- pushes mountains slightly out of the oasis and towards the edges of the map -->
+  <li>BMT_GenstepOasisTerrain</li>		<!-- generates the actual oasis -->
 </extraGenSteps>
 ``` 
-New gensteps used like this
-BMT_GenstepOasisElevation - makes mountains lower inside the oasis and slightly higher outside the oasis
-BMT_GenstepOasisTerrain - generates the terrain of the oasis 
-The 2 gensteps are linked, so the center point and size will be shared between them for any given map
 
 
 # Caverns

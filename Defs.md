@@ -11,8 +11,8 @@ By default, `backgroundEndogenePath`, `backgroundXenogenePath`, `backgroundArchi
 `backgroundArchiteEndogenePath` - Archite endogene.
 `backgroundArchiteXenogenePath` - Archite xenogene.
 
-```
-<BiomesCore.Defs.BMT_GeneDef>
+```xml
+  <BiomesCore.Defs.BMT_GeneDef>
 	<defName>NewGene</defName>
 	<label>GENE WITH BACKGROUND</label>
 	<description>TEST</description>
@@ -25,7 +25,7 @@ By default, `backgroundEndogenePath`, `backgroundXenogenePath`, `backgroundArchi
 	<!-- <backgroundArchiteXenogenePath>UI/Xenotype/GeneBackground_Mushkin</backgroundArchiteXenogenePath> -->
 	<!-- Used if backgroundPath is empty -->
 	<iconPath>UI/Gene/NewGene</iconPath>
-</BiomesCore.Defs.BMT_GeneDef>
+  </BiomesCore.Defs.BMT_GeneDef>
 ```
 
 Example `backgroundPath` (PL and Mushkins):
